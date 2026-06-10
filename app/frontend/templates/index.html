@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal Finance CSV Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Personal Finance CSV Analyzer</h1>
+    <p>上傳固定格式 CSV，查看支出分類、月統計與異常支出提示。</p>
+
+    <section class="card">
+      <h2>註冊</h2>
+      <input id="register-email" type="email" placeholder="email" />
+      <input id="register-password" type="password" placeholder="password 至少 8 字元" />
+      <button onclick="register()">註冊</button>
+      <p id="register-result"></p>
+    </section>
+
+    <section class="card">
+      <h2>登入</h2>
+      <input id="login-email" type="email" placeholder="email" />
+      <input id="login-password" type="password" placeholder="password" />
+      <button onclick="login()">登入</button>
+      <p id="login-result"></p>
+    </section>
+
+    <section class="card">
+      <h2>下一步</h2>
+      <p>登入後前往 Dashboard。</p>
+      <a href="/dashboard">前往 Dashboard</a>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

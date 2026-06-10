@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - Personal Finance CSV Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Dashboard</h1>
+    <p>請先在首頁登入。Token 會存在瀏覽器 localStorage。</p>
+
+    <section class="card">
+      <h2>上傳 CSV</h2>
+      <input id="csv-file" type="file" accept=".csv" />
+      <button onclick="uploadCsv()">上傳</button>
+      <pre id="upload-result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>月支出統計</h2>
+      <button onclick="loadMonthlySpending()">載入</button>
+      <pre id="monthly-result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>分類支出統計</h2>
+      <button onclick="loadCategoryBreakdown()">載入</button>
+      <pre id="category-result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>最大支出</h2>
+      <button onclick="loadTopExpenses()">載入</button>
+      <pre id="top-expenses-result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>異常支出</h2>
+      <button onclick="loadAnomalies()">載入</button>
+      <pre id="anomalies-result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>交易列表</h2>
+      <button onclick="loadTransactions()">載入</button>
+      <pre id="transactions-result"></pre>
+    </section>
+
+    <p><a href="/">回首頁</a></p>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
